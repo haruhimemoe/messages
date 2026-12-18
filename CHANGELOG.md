@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.2.13] - 2026-12-18
+
+### Added
+
+- `train`: strings for maps, insights, scout and match costs, tournament training and teams.
+
 ## [0.2.12] - 2026-12-18
 
 ### Added
@@ -99,7 +105,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - English catalogs and the loader: `loadMessages`, `messagesLoader`, `LOCALES`, `NAMESPACES`, `DEFAULT_LOCALE`.
 - `messages-check-keys`, a command that checks an app's translation keys against the English catalogs.
 
-[unreleased]: https://github.com/haruhimemoe/messages/compare/v0.2.12...HEAD
+[unreleased]: https://github.com/haruhimemoe/messages/compare/v0.2.13...HEAD
+[0.2.13]: https://github.com/haruhimemoe/messages/compare/v0.2.12...v0.2.13
 [0.2.12]: https://github.com/haruhimemoe/messages/compare/v0.2.11...v0.2.12
 [0.2.11]: https://github.com/haruhimemoe/messages/compare/v0.2.10...v0.2.11
 [0.2.10]: https://github.com/haruhimemoe/messages/compare/v0.2.9...v0.2.10
