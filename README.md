@@ -14,7 +14,7 @@ No dependencies. Node 22.12 or later, or any bundler that handles `import()`.
 
 ## Use
 
-Each catalog is one namespace: `ui` for [@haruhimemoe/ui](https://github.com/haruhimemoe/ui) and next-kit's built-in text, `common` for what every tool shares, and one per app (`packs`, `pools`, `bb`, `tourney`, `hub`, `harumin-site`, `harumin-bot`).
+Each catalog is one namespace: `ui` for [@haruhimemoe/ui](https://github.com/haruhimemoe/ui) and next-kit's built-in text, `common` for what every tool shares, and one per app (`packs`, `pools`, `bb`, `tourney`, `train`, `hub`, `harumin-site`, `harumin-bot`).
 
 ```ts
 import { loadMessages, messagesLoader, LOCALES, NAMESPACES } from "@haruhimemoe/messages";
