@@ -17,7 +17,7 @@
   },
   "home": {
     "title": "Your osu! skills, from your usual play",
-    "lead": "train reads your pinned, best and recent scores and shows aim, speed, stamina, accuracy, reading and precision per mod. One pop-off or one bad day doesn't move it.",
+    "lead": "train reads your pinned, best and recent scores and shows your aim and tapping, your reading, and the tourney skills (alt, tech, precision) per mod. One pop-off or one bad day doesn't move it.",
     "lookup": "Look up a player",
     "username": "osu! username",
     "go": "Show profile",
@@ -71,12 +71,12 @@
     },
     "skills": {
       "aim": "Aim",
-      "speed": "Speed",
-      "stamina": "Stamina",
-      "accuracy": "Accuracy",
+      "tapping": "Tapping",
       "reading": "Reading",
+      "alt": "Alt",
+      "tech": "Tech",
       "precision": "Precision",
-      "tech": "Tech"
+      "mixed": "Mixed"
     },
     "statuses": {
       "ranked": "Ranked",
@@ -218,6 +218,15 @@
         "elitebotix": "Elitebotix: maps with one score are skipped and scores under 10,000 left out. For each map, a player's score divided by the middle score (in an even lobby, the middle of everyone else). Per player, the mean of those times (0.8 + 0.2 times maps played), then divided by the middle player's result."
       },
       "warmupsNote": "Warmups are the first finished maps, left out of costs and map wins."
+    },
+    "shape": {
+      "title": "Play style",
+      "similar": "{a} and {b} have a similar play style: the same skills stand out for each.",
+      "different": "{a} and {b} play differently: their strengths sit in different skills.",
+      "unknown": "Not enough reads on both sides to compare play style yet.",
+      "subSimilar": "Their sub-skills line up too.",
+      "subDifferent": "Their sub-skills split apart.",
+      "note": "Style compares each player against their own level, so a stronger player can still play like a weaker one."
     }
   },
   "training": {
@@ -384,8 +393,8 @@
     "weakest": "Your lowest skill index is {skill} ({index}).",
     "noWeakest": "Not enough plays yet to pick a lowest skill.",
     "none": "No skill index yet. train needs scores with NM, HD, HR, HDHR or DT.",
-    "stamina": "Stamina only counts maps of 1 minute or longer.",
-    "staminaAll": "Stamina only counts maps of 1 minute or longer, and none of these scores are that long.",
+    "stamina": "Tapping stamina only counts maps of 1 minute or longer.",
+    "staminaAll": "Tapping stamina only counts maps of 1 minute or longer, and none of these scores are that long.",
     "starLevel": "your star level",
     "notEnough": "not enough plays",
     "chart": "Skill index: {summary}",
@@ -412,30 +421,41 @@
       "aim": {
         "jumps": "Jumps",
         "flow": "Flow",
-        "sliders": "Sliders"
+        "sliders": "Sliders",
+        "sharpAngles": "Sharp angles"
       },
-      "speed": {
+      "tapping": {
         "bursts": "Bursts",
         "streams": "Streams",
-        "deathstreams": "Deathstreams"
-      },
-      "stamina": {
-        "sustained": "Sustained"
-      },
-      "accuracy": {
-        "od": "OD",
-        "rhythm": "Rhythm"
+        "deathstreams": "Deathstreams",
+        "stamina": "Stamina"
       },
       "reading": {
         "lowAr": "Low AR",
         "highAr": "High AR",
         "hidden": "Hidden"
       },
+      "alt": {
+        "spacedStreams": "Spaced streams",
+        "cutStreams": "Cut streams",
+        "oddCounts": "Odd bursts"
+      },
+      "tech": {
+        "rhythmChanges": "Rhythm changes",
+        "mixedSnaps": "Mixed snaps",
+        "sliderTech": "Slider tech"
+      },
       "precision": {
         "smallCs": "Small circles",
-        "sharpAngles": "Sharp angles"
+        "highOd": "High OD"
       }
-    }
+    },
+    "tiers": {
+      "core": "Mechanics",
+      "reading": "Reading",
+      "tourney": "Tourney"
+    },
+    "tourneyNote": "For tourney prep: alt, tech and precision only read from maps built around them, so they fill in slower."
   },
   "sources": {
     "title": "Reading more scores",
@@ -446,7 +466,8 @@
     "eta": "About {minutes} min left",
     "soon": "Almost done",
     "reassure": "This profile fills in as maps are rated. You can leave and come back.",
-    "done": "All caught up. Loading the full profile."
+    "done": "All caught up. Loading the full profile.",
+    "progressFinding": "{rated} maps rated, still finding more of your plays"
   },
   "subskills": {
     "title": "Sub-skills",
@@ -469,56 +490,66 @@
       "aim": {
         "jumps": "Jumps",
         "flow": "Flow",
-        "sliders": "Sliders"
+        "sliders": "Sliders",
+        "sharpAngles": "Sharp angles"
       },
-      "speed": {
+      "tapping": {
         "bursts": "Bursts",
         "streams": "Streams",
-        "deathstreams": "Deathstreams"
-      },
-      "stamina": {
-        "sustained": "Sustained"
-      },
-      "accuracy": {
-        "od": "OD",
-        "rhythm": "Rhythm"
+        "deathstreams": "Deathstreams",
+        "stamina": "Stamina"
       },
       "reading": {
         "lowAr": "Low AR",
         "highAr": "High AR",
         "hidden": "Hidden"
       },
+      "alt": {
+        "spacedStreams": "Spaced streams",
+        "cutStreams": "Cut streams",
+        "oddCounts": "Odd bursts"
+      },
+      "tech": {
+        "rhythmChanges": "Rhythm changes",
+        "mixedSnaps": "Mixed snaps",
+        "sliderTech": "Slider tech"
+      },
       "precision": {
         "smallCs": "Small circles",
-        "sharpAngles": "Sharp angles"
+        "highOd": "High OD"
       }
     },
     "lines": {
       "aim": {
         "jumps": "Big spaced jumps between notes",
         "flow": "Smooth, wide-angle movement",
-        "sliders": "Slider paths and slider-heavy patterns"
+        "sliders": "Slider paths and slider-heavy patterns",
+        "sharpAngles": "Sharp back-and-forth angles"
       },
-      "speed": {
+      "tapping": {
         "bursts": "Short runs of 3 to 8 quick notes",
         "streams": "Runs of 9 to 32 notes",
-        "deathstreams": "Runs of 33 notes or more"
-      },
-      "stamina": {
-        "sustained": "Long maps that keep the pressure on"
-      },
-      "accuracy": {
-        "od": "Hitting on time at high OD",
-        "rhythm": "Changing snaps and uneven rhythm"
+        "deathstreams": "Runs of 33 notes or more",
+        "stamina": "Long maps that keep the pressure on"
       },
       "reading": {
         "lowAr": "Reading slow approach rates (below 9)",
         "highAr": "Reading fast approach rates (10 and up)",
         "hidden": "Reading with HD"
       },
+      "alt": {
+        "spacedStreams": "Streams spaced wider than a circle's radius",
+        "cutStreams": "Streams broken by short gaps, so the lead hand flips",
+        "oddCounts": "Bursts of 3, 5 or 7 notes"
+      },
+      "tech": {
+        "rhythmChanges": "Rhythm that changes from one note to the next",
+        "mixedSnaps": "1/3 or 1/6 notes in a 1/4 map, or the other way round",
+        "sliderTech": "Odd slider shapes and slider-heavy patterns"
+      },
       "precision": {
         "smallCs": "Small circles (CS 5 and up)",
-        "sharpAngles": "Sharp back-and-forth angles"
+        "highOd": "Hitting on time at high OD"
       }
     }
   },
@@ -587,38 +618,43 @@
     },
     "skill": {
       "aim": "Aim",
-      "speed": "Speed",
-      "stamina": "Stamina",
-      "accuracy": "Accuracy",
+      "tapping": "Tapping",
       "reading": "Reading",
+      "alt": "Alt",
+      "tech": "Tech",
       "precision": "Precision"
     },
     "sub": {
       "aim": {
         "jumps": "Aim: jumps",
         "flow": "Aim: flow",
-        "sliders": "Aim: sliders"
+        "sliders": "Aim: sliders",
+        "sharpAngles": "Aim: sharp angles"
       },
-      "speed": {
-        "bursts": "Speed: bursts",
-        "streams": "Speed: streams",
-        "deathstreams": "Speed: deathstreams"
-      },
-      "stamina": {
-        "sustained": "Stamina: sustained"
-      },
-      "accuracy": {
-        "od": "Accuracy: OD",
-        "rhythm": "Accuracy: rhythm"
+      "tapping": {
+        "bursts": "Tapping: bursts",
+        "streams": "Tapping: streams",
+        "deathstreams": "Tapping: deathstreams",
+        "stamina": "Tapping: stamina"
       },
       "reading": {
         "lowAr": "Reading: low AR",
         "highAr": "Reading: high AR",
         "hidden": "Reading: HD"
       },
+      "alt": {
+        "spacedStreams": "Alt: spaced streams",
+        "cutStreams": "Alt: cut streams",
+        "oddCounts": "Alt: odd bursts"
+      },
+      "tech": {
+        "rhythmChanges": "Tech: rhythm changes",
+        "mixedSnaps": "Tech: mixed snaps",
+        "sliderTech": "Tech: slider tech"
+      },
       "precision": {
         "smallCs": "Precision: small CS",
-        "sharpAngles": "Precision: sharp angles"
+        "highOd": "Precision: high OD"
       }
     },
     "other": "Other",

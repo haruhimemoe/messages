@@ -6,6 +6,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.2.15] - 2026-12-19
+
+### Added
+
+- `train`: skill tier labels (`index.tiers`, `index.tourneyNote`), the scout play style verdict (`scout.shape`), the "still finding" read progress line (`sources.progressFinding`) and copy for the new sub-skills: aim sharp angles, tapping stamina, alt (spaced streams, cut streams, odd bursts), tech (rhythm changes, mixed snaps, slider tech) and precision high OD.
+
+### Changed
+
+- `train`: skill names follow analysis 0.3.0. Speed is now tapping; stamina is a tapping sub-skill; maps classes add alt and mixed.
+
+### Removed
+
+- `train`: the speed, stamina and accuracy skill names and the `speed.*`, `stamina.sustained`, `accuracy.*` and `precision.sharpAngles` sub-skill names.
+
 ## [0.2.14] - 2026-12-19
 
 ### Added
@@ -111,7 +125,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - English catalogs and the loader: `loadMessages`, `messagesLoader`, `LOCALES`, `NAMESPACES`, `DEFAULT_LOCALE`.
 - `messages-check-keys`, a command that checks an app's translation keys against the English catalogs.
 
-[unreleased]: https://github.com/haruhimemoe/messages/compare/v0.2.14...HEAD
+[unreleased]: https://github.com/haruhimemoe/messages/compare/v0.2.15...HEAD
+[0.2.15]: https://github.com/haruhimemoe/messages/compare/v0.2.14...v0.2.15
 [0.2.14]: https://github.com/haruhimemoe/messages/compare/v0.2.13...v0.2.14
 [0.2.13]: https://github.com/haruhimemoe/messages/compare/v0.2.12...v0.2.13
 [0.2.12]: https://github.com/haruhimemoe/messages/compare/v0.2.11...v0.2.12
