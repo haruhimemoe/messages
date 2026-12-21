@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.2.16] - 2026-12-21
+
 ### Removed
 
 - `train`: the deathstreams and small circles sub-skill labels (`index.sub`, `subskills.names`, `subskills.lines`, `periods.sub`). analysis 0.4.0 dropped both sub-skills.
@@ -129,7 +131,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - English catalogs and the loader: `loadMessages`, `messagesLoader`, `LOCALES`, `NAMESPACES`, `DEFAULT_LOCALE`.
 - `messages-check-keys`, a command that checks an app's translation keys against the English catalogs.
 
-[unreleased]: https://github.com/haruhimemoe/messages/compare/v0.2.15...HEAD
+[unreleased]: https://github.com/haruhimemoe/messages/compare/v0.2.16...HEAD
+[0.2.16]: https://github.com/haruhimemoe/messages/compare/v0.2.15...v0.2.16
 [0.2.15]: https://github.com/haruhimemoe/messages/compare/v0.2.14...v0.2.15
 [0.2.14]: https://github.com/haruhimemoe/messages/compare/v0.2.13...v0.2.14
 [0.2.13]: https://github.com/haruhimemoe/messages/compare/v0.2.12...v0.2.13
