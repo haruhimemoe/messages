@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Removed
+
+- `train`: the deathstreams and small circles sub-skill labels (`index.sub`, `subskills.names`, `subskills.lines`, `periods.sub`). analysis 0.4.0 dropped both sub-skills.
+
 ## [0.2.15] - 2026-12-19
 
 ### Added

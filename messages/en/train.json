@@ -427,7 +427,6 @@
       "tapping": {
         "bursts": "Bursts",
         "streams": "Streams",
-        "deathstreams": "Deathstreams",
         "stamina": "Stamina"
       },
       "reading": {
@@ -446,7 +445,6 @@
         "sliderTech": "Slider tech"
       },
       "precision": {
-        "smallCs": "Small circles",
         "highOd": "High OD"
       }
     },
@@ -496,7 +494,6 @@
       "tapping": {
         "bursts": "Bursts",
         "streams": "Streams",
-        "deathstreams": "Deathstreams",
         "stamina": "Stamina"
       },
       "reading": {
@@ -515,7 +512,6 @@
         "sliderTech": "Slider tech"
       },
       "precision": {
-        "smallCs": "Small circles",
         "highOd": "High OD"
       }
     },
@@ -529,7 +525,6 @@
       "tapping": {
         "bursts": "Short runs of 3 to 8 quick notes",
         "streams": "Runs of 9 to 32 notes",
-        "deathstreams": "Runs of 33 notes or more",
         "stamina": "Long maps that keep the pressure on"
       },
       "reading": {
@@ -548,7 +543,6 @@
         "sliderTech": "Odd slider shapes and slider-heavy patterns"
       },
       "precision": {
-        "smallCs": "Small circles (CS 5 and up)",
         "highOd": "Hitting on time at high OD"
       }
     }
@@ -634,7 +628,6 @@
       "tapping": {
         "bursts": "Tapping: bursts",
         "streams": "Tapping: streams",
-        "deathstreams": "Tapping: deathstreams",
         "stamina": "Tapping: stamina"
       },
       "reading": {
@@ -653,7 +646,6 @@
         "sliderTech": "Tech: slider tech"
       },
       "precision": {
-        "smallCs": "Precision: small CS",
         "highOd": "Precision: high OD"
       }
     },
